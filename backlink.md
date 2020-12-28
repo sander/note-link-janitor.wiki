@@ -1,0 +1,1 @@
+A link pointing to the current page.
