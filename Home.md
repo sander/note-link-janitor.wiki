@@ -1,1 +1,1 @@
-This example wiki demonstrates [[backlink]]s.
+This example [[wiki]] demonstrates [[backlink]]s.
